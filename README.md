@@ -1,3 +1,3 @@
 # Git For Everyone 
 
-HI!!
+HI!! 기초부터 차근차근
